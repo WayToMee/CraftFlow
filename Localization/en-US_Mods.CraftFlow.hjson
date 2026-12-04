@@ -1,0 +1,304 @@
+Keybinds: {
+	ShowRecipes.DisplayName: Show Item Recipes / Sources
+	ShowUses.DisplayName: Show Item Uses
+	PinItem.DisplayName: Bookmark / Pin Item to HUD
+	ToggleSidebar.DisplayName: Toggle CraftFlow Sidebar
+	NavigateBack.DisplayName: Inspector History Back
+	NavigateForward.DisplayName: Inspector History Forward
+}
+
+Configs: {
+	ClientConfig: {
+		DisplayName: CraftFlow Client Settings
+
+		Headers: {
+			Appearance: Appearance & Theme
+			SidebarAndSearch: Sidebar & Search
+			TrackerAndStorage: HUD Tracker & Storage Scanning
+		}
+
+		Theme: {
+			Label: Visual Theme Preset
+			Tooltip: Choose the visual glass palette for CraftFlow panels.
+		}
+
+		PanelOpacity: {
+			Label: Panel Opacity
+			Tooltip: Adjusts background translucency of panels and widgets.
+		}
+
+		SidebarSlotSize: {
+			Label: Sidebar Slot Size
+			Tooltip: Size of item cells in the sidebar grid (in pixels).
+		}
+
+		SidebarMaxColumns: {
+			Label: Max Sidebar Columns
+			Tooltip: Maximum number of item columns shown in the sidebar.
+		}
+
+		EnableUiSounds: {
+			Label: Tactile UI Sounds
+			Tooltip: Play subtle native Terraria click, open/close, and recipe-completion sounds.
+		}
+
+		SidebarPosition: {
+			Label: Sidebar Anchor Side
+			Tooltip: Side of the screen where the item browser docks.
+		}
+
+		AutoOpenWithInventory: {
+			Label: Auto-Show With Inventory
+			Tooltip: Automatically display the sidebar whenever the player inventory is open.
+		}
+
+		ShowBookmarksBar: {
+			Label: Show Bookmarks Section
+			Tooltip: Display bookmarked items above the main item grid.
+		}
+
+		EnableFuzzySearch: {
+			Label: Fuzzy Search
+			Tooltip: Match items even with typos, abbreviations, or partial subsequences.
+		}
+
+		EnableKeyboardLayoutFallback: {
+			Label: Bilingual Layout Fallback (QWERTY <-> ЙЦУКЕН)
+			Tooltip: Automatically match queries typed in the wrong keyboard layout.
+		}
+
+		ScanPersonalBanks: {
+			Label: Scan Personal Banks
+			Tooltip: Include Piggy Bank, Safe, Defender's Forge, and Void Vault in owned item counts.
+		}
+
+		AlwaysScanVoidVault: {
+			Label: Always Include Void Vault
+			Tooltip: Count Void Vault items even if Void Bag is not currently in inventory.
+		}
+
+		ScanNearbyChests: {
+			Label: Scan Nearby World Chests
+			Tooltip: Include items from nearby world chests (or cached opened chests in multiplayer).
+		}
+
+		NearbyChestRadiusTiles: {
+			Label: Nearby Chest Scan Radius (Tiles)
+			Tooltip: Maximum distance in tiles to scan world chests for materials.
+		}
+
+		EnableMagicStorageIntegration: {
+			Label: Magic Storage Integration
+			Tooltip: Automatically include items and crafting stations from linked Magic Storage units.
+		}
+
+		HighlightNeededItemsInSlots: {
+			Label: Spotlight Needed Ingredients in Slots
+			Tooltip: Highlight missing ingredients for pinned HUD recipes inside chests, shops, and inventory slots.
+		}
+
+		ShowNeededForPinnedTooltip: {
+			Label: Show "Needed for Pinned Recipe" in Tooltips
+			Tooltip: Add a subtle reminder line to item tooltips when the item is needed for an active HUD pin.
+		}
+
+		AutoUnpinCompleted: {
+			Label: Auto-Unpin Completed Targets
+			Tooltip: Automatically unpin a tracked recipe once the target item quantity is acquired.
+		}
+
+		HideCompletedMaterialsInHud: {
+			Label: Hide Collected Materials in HUD
+			Tooltip: Hide individual material rows in the HUD Shopping List once fully collected.
+		}
+
+		HudScale: {
+			Label: Pinned HUD Scale
+			Tooltip: Scale multiplier for the on-screen pinned recipe tracker widget.
+		}
+	}
+
+	ThemePreset: {
+		Tooltip: Visual color palette preset.
+
+		ObsidianGlass: {
+			Label: Obsidian Glass
+			Tooltip: ""
+		}
+
+		SlateMinimal: {
+			Label: Slate Minimal
+			Tooltip: ""
+		}
+
+		ClassicTerraria: {
+			Label: Classic Terraria
+			Tooltip: ""
+		}
+
+		AetherShimmer: {
+			Label: Aether Shimmer
+			Tooltip: ""
+		}
+	}
+
+	SidebarAnchor: {
+		Tooltip: Screen edge where the sidebar docks.
+
+		Right: {
+			Label: Right Edge
+			Tooltip: ""
+		}
+
+		Left: {
+			Label: Left Edge
+			Tooltip: ""
+		}
+	}
+}
+
+UI: {
+	Sidebar: {
+		Title: CraftFlow
+		SearchPlaceholder: Search... (@mod #tip $station)
+		SearchSyntaxHelp: @mod • #tooltip • $station • LMB/[R]: Recipes • RMB/[U]: Uses • Shift+Click: Pin • Alt+Click: Bookmark • Alt+RMB: Ping Chest
+		ClearSearch: Clear search
+		CollapseTooltip: Collapse / Expand CraftFlow sidebar
+		OpenSettingsTooltip: Open CraftFlow Settings
+		CycleThemeTooltip: Switch Theme (Active: {0})
+		ResetPosition: Reset window position & size (or double-click header)
+		ResizeHint: Drag corner to resize window
+		BookmarksTitle: ★ Bookmarks
+		BookmarksHint: Press [A] or Alt+Click an item to bookmark
+		ItemsCount: "{0} items"
+		HintLmbRecipes: LMB / [R]: Recipes
+		HintRmbUses: RMB / [U]: Uses • Alt+RMB: Ping Chest
+		HintPin: Alt+LMB: Bookmark • Shift+LMB: Pin
+		ModFilterAll: All Mods
+		ModDropdownTooltip: LMB: Choose mod from list • RMB: Reset to All Mods
+	}
+
+	Sort: {
+		Default: ↕ ID
+		Rarity: ★ Rarity
+		Damage: ⚔ Dmg
+		Defense: 🛡 Def
+		Name: ↕ A–Z
+		Tooltip: LMB: Cycle sort order • RMB: Reset to Default
+	}
+
+	Filters: {
+		All: All Items
+		Weapons: Weapons
+		Melee: Melee
+		Ranged: Ranged
+		Magic: Magic
+		Summon: Summon
+		Armor: Armor
+		Accessories: Accessories
+		Potions: Potions & Food
+		Placeables: Tiles & Stations
+		Materials: Materials
+		InStorage: In Storage
+		InStorageTooltip: Show only items you currently own • Alt+RMB an item to highlight its chest!
+		CraftableNow: Craftable
+		CraftableTooltip: LMB: Craftable now • RMB: Toggle hiding walls & basic decor (★)
+	}
+
+	Inspector: {
+		Back: Back
+		Forward: Forward
+		ViewList: Sources & Recipes
+		ViewTree: Interactive Crafting Tree
+		PinArmorSet: Pin Set ({0})
+		PinArmorSetShort: +Set
+		PinArmorSetTooltip: Pin or unpin all matching pieces of this armor set
+		SyncMagicStorage: Find this item in open Magic Storage window
+		PinToHud: Pin to HUD Tracker
+		UnpinFromHud: Pinned on HUD (click to unpin)
+		Bookmark: Bookmark
+		Close: Close (Esc)
+		FilterPlaceholder: Filter...
+		TabRecipes: Recipes ({0})
+		TabUses: Uses ({0})
+		TabShimmer: Shimmer ({0})
+		TabDrops: Drops ({0})
+		TabLoot: Bags ({0})
+		TabShops: Shops ({0})
+		NoSourcesFound: No known recipes or drop sources found for this item.
+		ByHand: By Hand (No Station)
+		StationAvailable: Nearby
+		StationMissing: Missing Station
+		ConditionsLabel: Conditions:
+		ShimmerTransmuteTo: Transmutes into:
+		ShimmerTransmuteFrom: Transmuted from:
+		ShimmerDecraft: Shimmer Decrafting:
+		ExtractinatorSource: Extractinator ({0})
+		DropChance: "{0}%"
+		DropStack: x{0}–{1}
+		ShopPrice: Price:
+		FreePrice: Free
+		AnyGroupPrefix: "Any "
+		KillsCount: Kills: {0}
+		ClickNpcHint: LMB: Inspect all drops & shop items of {0}
+	}
+
+	Tree: {
+		FitToView: Fit
+		ResetZoom: 100%
+		ResetPruned: Restore
+		ModeIngredients: ↙ Recipe
+		ModeUpgrades: ↗ Upgrades
+		QtyHint: Target quantity (-/+ • Shift ±10 • Ctrl ±100 • Click to reset x1)
+		ToggleMaterialsDrawer: Show / Hide Base Materials Drawer
+		ShareChat: Chat
+		ShareChatTooltip: Share missing shopping list to multiplayer chat with item icons
+		ShoppingListTitle: Base Materials
+		StationsTitle: Required Stations
+		NextCraftableTitle: Ready to Craft
+		NodePrunedBadge: Marked Owned
+		NodeCycleBadge: Cycle Guard
+		NodeAltRecipeHint: Click badge to switch recipe ({0}/{1})
+		NodePruneHint: RMB / Shift+Click: Toggle 'Already Have' • Alt+RMB: Ping Chest
+		NodeInspectHint: Double-Click: Inspect item • Alt+RMB: Ping Chest
+		CraftsCount: "{0}x crafts"
+	}
+
+	HUD: {
+		Title: Pinned Tracker
+		ModeMaterials: Materials
+		ModeSteps: Next Steps
+		Completed: Ready / Collected!
+		ClearAll: Clear All
+		DragHint: Drag header to move (Double-Click to reset)
+		UnpinTooltip: Unpin target
+		FromCachedChests: Includes cached multiplayer chests
+		FromMagicStorage: Magic Storage linked (includes remote & stations)
+		AllStepsWaiting: Gather base materials first
+		FocusVanillaCraftHint: LMB: Jump to recipe in Crafting bar • RMB: Open Inspector
+	}
+
+	Locator: {
+		Inventory: Inventory
+		Chest: Chest
+		PingHintShort: "[Alt+RMB: Ping Chest]"
+	}
+
+	Tooltips: {
+		NeededForPinned: ✦ CraftFlow: Needed for {0} ({1}/{2})
+		CompareVs: vs {0}
+		StatDmg: Dmg
+		StatCrit: Crit
+		StatUseTime: Use
+		StatDef: Def
+		StatPick: Pick
+		StatAxe: Axe
+		StatHammer: Hammer
+		StatWingTime: Flight
+	}
+
+	Chat: {
+		ShoppingListPrefix: "Need for {0}: "
+		ReadyPrefix: Ready to craft {0}!
+	}
+}

@@ -1,0 +1,9 @@
+displayName = CraftFlow v1.0.2
+author = WayMee
+version = 1.0.2
+side = Client
+hideCode = false
+hideResources = false
+includeSource = false
+buildIgnore = icon_workshop.png, *.jpg, *.csproj, *.user, *.json, *.md, *.ps1, obj\*, bin\*, .vs\*, .git\*, .idea\*
+homepage = https://steamcommunity.com/sharedfiles/filedetails/?id=3849319991

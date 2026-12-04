@@ -1,0 +1,304 @@
+Keybinds: {
+	ShowRecipes.DisplayName: Показать рецепты / источники предмета
+	ShowUses.DisplayName: Показать использование предмета
+	PinItem.DisplayName: В закладки / Закрепить на экране
+	ToggleSidebar.DisplayName: Скрыть / Показать панель CraftFlow
+	NavigateBack.DisplayName: Назад по истории инспектора
+	NavigateForward.DisplayName: Вперёд по истории инспектора
+}
+
+Configs: {
+	ClientConfig: {
+		DisplayName: Настройки клиента CraftFlow
+
+		Headers: {
+			Appearance: Внешний вид и тема
+			SidebarAndSearch: Боковая панель и поиск
+			TrackerAndStorage: HUD-трекер и сканирование хранилищ
+		}
+
+		Theme: {
+			Label: Цветовая тема
+			Tooltip: Выберите визуальный пресет полупрозрачных панелей CraftFlow.
+		}
+
+		PanelOpacity: {
+			Label: Непрозрачность панелей
+			Tooltip: Регулирует плотность тёмного стекла панелей и виджетов.
+		}
+
+		SidebarSlotSize: {
+			Label: Размер ячеек сайдбара
+			Tooltip: Размер иконок предметов в сетке боковой панели (в пикселях).
+		}
+
+		SidebarMaxColumns: {
+			Label: Максимум колонок сайдбара
+			Tooltip: Максимальное число столбцов предметов в боковой панели.
+		}
+
+		EnableUiSounds: {
+			Label: Тактильные звуки интерфейса
+			Tooltip: Воспроизводить мягкие ванильные звуки кликов, открытия окон и завершения сбора рецепта.
+		}
+
+		SidebarPosition: {
+			Label: Сторона привязки сайдбара
+			Tooltip: Край экрана, у которого закрепляется панель поиска предметов.
+		}
+
+		AutoOpenWithInventory: {
+			Label: Открывать вместе с инвентарём
+			Tooltip: Автоматически показывать боковую панель при открытии инвентаря игрока.
+		}
+
+		ShowBookmarksBar: {
+			Label: Показывать панель закладок
+			Tooltip: Отображать избранные предметы над основной сеткой поиска.
+		}
+
+		EnableFuzzySearch: {
+			Label: Умный нечёткий поиск (Fuzzy)
+			Tooltip: Находить предметы даже с опечатками, сокращениями и частичным совпадением.
+		}
+
+		EnableKeyboardLayoutFallback: {
+			Label: Автоперевод раскладки (QWERTY <-> ЙЦУКЕН)
+			Tooltip: Находить русские и английские названия даже при наборе в другой раскладке.
+		}
+
+		ScanPersonalBanks: {
+			Label: Сканировать личные хранилища
+			Tooltip: Учитывать Свинью-копилку, Сейф, Кузню защитника и Хранилище пустоты.
+		}
+
+		AlwaysScanVoidVault: {
+			Label: Всегда учитывать Хранилище пустоты
+			Tooltip: Считать предметы в Хранилище пустоты даже без Сумки пустоты в инвентаре.
+		}
+
+		ScanNearbyChests: {
+			Label: Сканировать ближайшие сундуки
+			Tooltip: Учитывать ресурсы из ближайших сундуков мира (или кэша открытых сундуков в мультиплеере).
+		}
+
+		NearbyChestRadiusTiles: {
+			Label: Радиус поиска сундуков (в блоках)
+			Tooltip: Максимальное расстояние в блоках для сканирования сундуков вокруг игрока.
+		}
+
+		EnableMagicStorageIntegration: {
+			Label: Интеграция с Magic Storage
+			Tooltip: Автоматически учитывать предметы и станции крафта из подключённой сети Magic Storage.
+		}
+
+		HighlightNeededItemsInSlots: {
+			Label: Подсвечивать нужные ингредиенты в ячейках
+			Tooltip: Отмечать недостающие предметы для закреплённых крафтов в сундуках, магазинах и инвентаре.
+		}
+
+		ShowNeededForPinnedTooltip: {
+			Label: Строка «Нужно для закреплённого крафта» в тултипе
+			Tooltip: Показывать напоминание в описании предмета, если он нужен для активной цели в HUD.
+		}
+
+		AutoUnpinCompleted: {
+			Label: Авто-открепление собранных целей
+			Tooltip: Автоматически убирать рецепт с экрана, когда нужное количество предмета собрано.
+		}
+
+		HideCompletedMaterialsInHud: {
+			Label: Скрывать собранные материалы в HUD
+			Tooltip: Скрывать строки базовых ресурсов в виджете после полного сбора.
+		}
+
+		HudScale: {
+			Label: Масштаб HUD-трекера
+			Tooltip: Множитель размера закреплённого на экране виджета ресурсов.
+		}
+	}
+
+	ThemePreset: {
+		Tooltip: Пресет цветовой палитры интерфейса.
+
+		ObsidianGlass: {
+			Label: Obsidian Glass (Тёмное стекло)
+			// Tooltip: ""
+		}
+
+		SlateMinimal: {
+			Label: Slate Minimal (Графит)
+			// Tooltip: ""
+		}
+
+		ClassicTerraria: {
+			Label: Classic Terraria (Классика)
+			// Tooltip: ""
+		}
+
+		AetherShimmer: {
+			Label: Aether Shimmer (Эфирный шиммер)
+			// Tooltip: ""
+		}
+	}
+
+	SidebarAnchor: {
+		Tooltip: Сторона экрана для боковой панели.
+
+		Right: {
+			Label: Справа
+			// Tooltip: ""
+		}
+
+		Left: {
+			Label: Слева
+			// Tooltip: ""
+		}
+	}
+}
+
+UI: {
+	Sidebar: {
+		Title: CraftFlow
+		SearchPlaceholder: Поиск... (@мод #тултип $станция)
+		SearchSyntaxHelp: @мод • #тултип • $станция • ЛКМ/[R]: Рецепт • ПКМ/[U]: Куда идёт • Shift+ЛКМ: На экран • Alt+ЛКМ: Закладка • Alt+ПКМ: Сундук
+		ClearSearch: Очистить поиск
+		CollapseTooltip: Свернуть / Развернуть панель CraftFlow
+		OpenSettingsTooltip: Открыть настройки CraftFlow
+		CycleThemeTooltip: Сменить тему оформления (Сейчас: {0})
+		ResetPosition: Вернуть стандартный размер и позицию (или двойной клик по шапке)
+		ResizeHint: Потяните за уголок для изменения размера окна
+		BookmarksTitle: ★ Закладки
+		BookmarksHint: Нажмите [A] или Alt+ЛКМ по предмету для закладки
+		ItemsCount: "{0} предм."
+		HintLmbRecipes: ЛКМ / [R]: Рецепты
+		HintRmbUses: ПКМ / [U]: Использование • Alt+ПКМ: Найти сундук
+		HintPin: Alt+ЛКМ: В закладки • Shift+ЛКМ: На экран
+		ModFilterAll: Все моды
+		ModDropdownTooltip: ЛКМ: Выбрать мод из списка • ПКМ: Сбросить на «Все моды»
+	}
+
+	Sort: {
+		Default: ↕ ID
+		Rarity: ★ Редк.
+		Damage: ⚔ Урон
+		Defense: 🛡 Защ.
+		Name: ↕ А–Я
+		Tooltip: ЛКМ: Сменить сортировку • ПКМ: Сбросить по умолчанию
+	}
+
+	Filters: {
+		All: Все предметы
+		Weapons: Оружие
+		Melee: Воин
+		Ranged: Стрелок
+		Magic: Маг
+		Summon: Призыв
+		Armor: Броня
+		Accessories: Аксессуары
+		Potions: Зелья и еда
+		Placeables: Блоки и станции
+		Materials: Материалы
+		InStorage: В наличии
+		InStorageTooltip: Только предметы из ваших хранилищ • Alt+ПКМ подсветит нужный сундук в мире!
+		CraftableNow: Доступно
+		CraftableTooltip: ЛКМ: Доступно к крафту • ПКМ: Скрывать стены и базовый декор (★)
+	}
+
+	Inspector: {
+		Back: Назад
+		Forward: Вперёд
+		ViewList: Источники и рецепты
+		ViewTree: Интерактивное дерево крафта
+		PinArmorSet: Весь сет ({0})
+		PinArmorSetShort: +Сет
+		PinArmorSetTooltip: Закрепить или открепить все части этого комплекта брони
+		SyncMagicStorage: Найти этот предмет в открытом окне Magic Storage
+		PinToHud: Закрепить на экране (HUD)
+		UnpinFromHud: Закреплено на экране (клик — убрать)
+		Bookmark: В закладки
+		Close: Закрыть (Esc)
+		FilterPlaceholder: Фильтр...
+		TabRecipes: Крафт ({0})
+		TabUses: В крафтах ({0})
+		TabShimmer: Шиммер ({0})
+		TabDrops: Дроп ({0})
+		TabLoot: Мешки ({0})
+		TabShops: Торговцы ({0})
+		NoSourcesFound: Известных рецептов или источников получения не найдено.
+		ByHand: Вручную (без станции)
+		StationAvailable: Рядом
+		StationMissing: Нет станции рядом
+		ConditionsLabel: Условия:
+		ShimmerTransmuteTo: Превращается в:
+		ShimmerTransmuteFrom: Получается в шиммере из:
+		ShimmerDecraft: Раскрафт в шиммере:
+		ExtractinatorSource: Промыватель ({0})
+		DropChance: "{0}%"
+		DropStack: x{0}–{1}
+		ShopPrice: Цена:
+		FreePrice: Бесплатно
+		AnyGroupPrefix: "Любой: "
+		KillsCount: Убито: {0}
+		ClickNpcHint: ЛКМ: Посмотреть весь дроп и товары «{0}»
+	}
+
+	Tree: {
+		FitToView: Вписать
+		ResetZoom: 100%
+		ResetPruned: Сброс
+		ModeIngredients: ↙ Крафт
+		ModeUpgrades: ↗ Апгрейды
+		QtyHint: Целевое количество (-/+ • Shift ±10 • Ctrl ±100 • Клик: сброс на x1)
+		ToggleMaterialsDrawer: Скрыть / Показать список базовых ресурсов
+		ShareChat: В чат
+		ShareChatTooltip: Отправить список недостающих материалов в чат с иконками предметов
+		ShoppingListTitle: Базовые ресурсы
+		StationsTitle: Нужные станции
+		NextCraftableTitle: Можно скрафтить сейчас
+		NodePrunedBadge: Уже есть
+		NodeCycleBadge: Защита цикла
+		NodeAltRecipeHint: Клик по бейджу меняет рецепт ({0}/{1})
+		NodePruneHint: ПКМ / Shift+Клик: «Уже есть» • Alt+ПКМ: Подсветить сундук
+		NodeInspectHint: Двойной клик: Открыть предмет • Alt+ПКМ: Подсветить сундук
+		CraftsCount: "{0}x крафт."
+	}
+
+	HUD: {
+		Title: Трекер крафта
+		ModeMaterials: Ресурсы
+		ModeSteps: По шагам
+		Completed: Собрано!
+		ClearAll: Очистить
+		DragHint: Перетащите заголовок для перемещения (Двойной клик — сброс)
+		UnpinTooltip: Открепить цель
+		FromCachedChests: С учётом кэша открытых сундуков
+		FromMagicStorage: Magic Storage подключён (включая станции и удалённый доступ)
+		AllStepsWaiting: Соберите базовые материалы
+		FocusVanillaCraftHint: ЛКМ: Перейти к рецепту в линейке крафта • ПКМ: Открыть в инспекторе
+	}
+
+	Locator: {
+		Inventory: Инвентарь
+		Chest: Сундук
+		PingHintShort: "[Alt+ПКМ: Подсветить сундук]"
+	}
+
+	Tooltips: {
+		NeededForPinned: ✦ CraftFlow: нужно для «{0}» ({1}/{2})
+		CompareVs: прот. {0}
+		StatDmg: Урон
+		StatCrit: Крит
+		StatUseTime: Скор
+		StatDef: Защ
+		StatPick: Кирка
+		StatAxe: Топор
+		StatHammer: Молот
+		StatWingTime: Полёт
+	}
+
+	Chat: {
+		ShoppingListPrefix: "Нужно для {0}: "
+		ReadyPrefix: Всё готово для крафта {0}!
+	}
+}

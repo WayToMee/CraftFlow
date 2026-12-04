@@ -1,0 +1,12 @@
+C:\Users\WayMee\.gemini\antigravity\scratch\CraftFlow\obj\Debug\net8.0\CraftFlow.csproj.AssemblyReference.cache
+C:\Users\WayMee\.gemini\antigravity\scratch\CraftFlow\obj\Debug\net8.0\CraftFlow.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\WayMee\.gemini\antigravity\scratch\CraftFlow\obj\Debug\net8.0\CraftFlow.AssemblyInfoInputs.cache
+C:\Users\WayMee\.gemini\antigravity\scratch\CraftFlow\obj\Debug\net8.0\CraftFlow.AssemblyInfo.cs
+C:\Users\WayMee\.gemini\antigravity\scratch\CraftFlow\obj\Debug\net8.0\CraftFlow.csproj.CoreCompileInputs.cache
+C:\Users\WayMee\.gemini\antigravity\scratch\CraftFlow\bin\Debug\net8.0\CraftFlow.deps.json
+C:\Users\WayMee\.gemini\antigravity\scratch\CraftFlow\bin\Debug\net8.0\CraftFlow.dll
+C:\Users\WayMee\.gemini\antigravity\scratch\CraftFlow\bin\Debug\net8.0\CraftFlow.pdb
+C:\Users\WayMee\.gemini\antigravity\scratch\CraftFlow\obj\Debug\net8.0\CraftFlow.dll
+C:\Users\WayMee\.gemini\antigravity\scratch\CraftFlow\obj\Debug\net8.0\refint\CraftFlow.dll
+C:\Users\WayMee\.gemini\antigravity\scratch\CraftFlow\obj\Debug\net8.0\CraftFlow.pdb
+C:\Users\WayMee\.gemini\antigravity\scratch\CraftFlow\obj\Debug\net8.0\ref\CraftFlow.dll

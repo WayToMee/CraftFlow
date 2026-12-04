@@ -1,0 +1,12 @@
+[i:4956] [c/58A6FF:CraftFlow] — Next-Gen Recipe Browser, Interactive Crafting Tree & Frameless HUD Tracker [i:5343]
+
+A sleek, ultra-fast, 100% client-side ([c/52D399:Multiplayer Safe]) crafting & item discovery suite inspired by EMI:
+
+• [c/FFD166:Interactive Pan & Zoom Crafting Tree] — Visualize multi-tier recipes AND forward Upgrade Paths, prune owned branches, switch alt recipes & Shimmer transmutations, and calculate exact base materials for x1–x9999 crafts.
+• [c/52D399:Frameless Quest-Style HUD Tracker] — Pin any item (or full armor set!) to track live gathering progress across Inventory, Piggy Bank/Safe/Forge/Void Vault, nearby Chests, and Magic Storage.
+• [c/C084FC:Unified Source & Bestiary Inspector] — Docked right beside the catalog: Recipes, Uses, Shimmer, NPC Drops (with spawn biomes & kill counts), Treasure Bags/Crates/Extractinator, and NPC Shops.
+• [c/38BDF8:Base Chest Locator & Spotlight] — Filter by 'In Storage', see exact chest breakdowns on hover, and press Alt+RMB to light up the exact chest in the world!
+• [c/F472B6:Deep Modpack & Bilingual Support] — Full Magic Storage integration (remote access, stored stations & search sync), dynamic modded DamageClasses (Rogue, Bard, Healer...), instant fuzzy search with EN/RU keyboard layout fallback, Ctrl stat comparison, and 4 glass themes.
+
+Hotkeys: [c/FFD166:R] Recipes • [c/FFD166:U] Uses • [c/FFD166:A] Pin to HUD • [c/FFD166:O] Toggle Sidebar
+Languages: English, Русский

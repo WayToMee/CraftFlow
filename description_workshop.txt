@@ -1,0 +1,25 @@
+--------------------------------------------------
+
+[h1]CraftFlow — Recipe Browser & Craft Tracker[/h1]
+[b]CraftFlow[/b] is a client-side recipe browser and resource tracker designed with a focus on convenience, speed, and seamless integration with large modpacks. It is 100% client-side (works on any multiplayer server even if the host doesn't have it installed) and doesn't slow down your game.
+
+[h3]Features:[/h3]
+[list]
+[*] [b]Interactive Crafting Tree:[/b] A visual, zoomable, and pannable tree for complex multi-tier items (Zenith, Terraspark Boots, etc.). Easily switch alternative recipes and Shimmer transmutations, or scale the target quantity on the fly.
+[*] [b]HUD Tracker:[/b] Pin recipes (or an entire Armor Set in one click) onto a borderless floating HUD. The mod calculates all required base materials and automatically updates your progress in real-time as you collect items or put them in chests.
+[*] [b]Item & NPC Inspector:[/b] A convenient sidebar showing Recipes, Uses, Shimmer transmutations, NPC Drops (with Bestiary spawn biomes and kill counters), Treasure Bags/Crates, and NPC Shops. Click any NPC to inspect their entire loot table and shop.
+[*] [b]Chest Locator:[/b] Search items across your Inventory, Piggy Bank, Safe, Void Vault, nearby Chests, and Magic Storage. Hovering over an item shows where it is, and Alt + Right-Click highlights the exact chest in the world.
+[*] [b]Deep Modpack & Magic Storage Integration:[/b] Full support for Magic Storage systems and automatic discovery/sorting of custom classes and items from Calamity, Thorium, and other big mods.
+[*] [b]Smart Search:[/b] Instant fuzzy search with automatic QWERTY <-> Cyrillic layout correction. Supports `@mod`, `#tooltip`, `$station` prefixes.
+[*] [b]Customizable Themes:[/b] Choose from several UI themes (like Obsidian Glass, Slate Minimal, Classic Terraria, and Aether Shimmer). Fully draggable, resizable, and customizable.
+[/list]
+
+[h3]Default Controls:[/h3]
+[list]
+[*] [b]R / Left-Click:[/b] Inspect Recipes & Sources
+[*] [b]U / Right-Click:[/b] Inspect Item Uses
+[*] [b]A / Shift + Left-Click:[/b] Pin / Unpin to HUD Tracker (Alt + Left-Click to Bookmark)
+[*] [b]Alt + Right-Click:[/b] Highlight world chests containing the item
+[*] [b]Hold Ctrl:[/b] Compare stats against equipped gear
+[*] [b]O:[/b] Toggle Sidebar
+[/list]
